@@ -4,6 +4,8 @@ Hum low to dive. High to soar. 40 levels. One verb.
 
 Part of [Face For Games](https://faceforgames.com) — accessible browser games with novel inputs.
 
+First prototype video (24 August 2026): [watch on X](https://x.com/FaceForGames/status/2092009498533593323)
+
 ## Quick start
 
 1. Open `note-pilot.html` in a browser (Chrome recommended).
